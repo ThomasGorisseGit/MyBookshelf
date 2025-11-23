@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: backend-gym-habits
+  jpa:
+    properties:
+      hibernate.dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: none
+  config:
+    import: file:.env.properties
+  profiles:
+    active: dev
+
+jwt:
+  key: ${SECRET}

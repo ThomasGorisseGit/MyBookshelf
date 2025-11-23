@@ -1,0 +1,13 @@
+spring:
+  config:
+    activate:
+      on-profile: prod # Ceci active la configuration pour la production
+  datasource:
+    # URL vers votre base de données en production
+    url: jdbc:postgresql://<HOST_PROD>:5432/gymdbk
+    username: produser
+    password: <MOT_DE_PASSE_SÉCURISÉ>
+  jpa:
+    hibernate:
+      # Sûr en production : vérifie le schéma mais ne le modifie pas
+      ddl-auto: validate
